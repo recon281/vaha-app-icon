@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sledovanie váhy</title>
+
+  <!-- Toto je skutočná ikonka pre "Pridať na plochu" — táto stránka je bežná
+       (nie obalená v žiadnom iframe ako appka na Apps Scripte), takže ju
+       Safari vidí správne. -->
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="icon" href="icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Sledovanie váhy">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#1b8a4a">
+
+  <!-- Zámerne ŽIADNE automatické presmerovanie — vďaka tomu sa dá na tejto
+       stránke pokojne zostať a normálne ju pridať na plochu (Zdieľať →
+       Pridať na plochu). Do appky sa ide jedným ťuknutím na tlačidlo nižšie. -->
+
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      background: #101010;
+      color: #ffffff;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .wrap {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      text-align: center;
+      padding: 24px;
+    }
+    img {
+      width: 96px;
+      height: 96px;
+      border-radius: 22px;
+      box-shadow: 0 8px 24px -8px rgba(0,0,0,0.6);
+    }
+    h1 { margin: 0; font-size: 19px; font-weight: 600; }
+    p { margin: 0; color: #c3c2b7; font-size: 14px; max-width: 280px; }
+    .btn {
+      margin-top: 6px;
+      display: inline-block;
+      background: #3987e5;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 600;
+      padding: 14px 28px;
+      border-radius: 999px;
+    }
+    .btn:active { opacity: 0.85; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <img src="icon.png" alt="Sledovanie váhy">
+    <h1>Sledovanie váhy</h1>
+    <p>Túto stránku si pridaj na plochu (Zdieľať → Pridať na plochu) — objaví sa s vlastnou ikonkou. Appku otvoríš odtiaľto tlačidlom nižšie.</p>
+    <a class="btn" href="https://script.google.com/macros/s/AKfycby_R1FhSf-NP_ZiGT5-1hAnwp6pRGzJUp0NM6VcpRmXuaOllIK5TigWfSkktwF1NgoW/exec">Otvoriť appku</a>
+  </div>
+</body>
+</html>
