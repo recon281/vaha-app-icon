@@ -15,9 +15,15 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="theme-color" content="#1b8a4a">
 
-  <!-- Zámerne ŽIADNE automatické presmerovanie — vďaka tomu sa dá na tejto
-       stránke pokojne zostať a normálne ju pridať na plochu (Zdieľať →
-       Pridať na plochu). Do appky sa ide jedným ťuknutím na tlačidlo nižšie. -->
+  <!-- Automatické presmerovanie do appky. POZOR: kým je toto zapnuté, na tejto
+       stránke sa nedá "zastaviť" — ak by si ju niekedy potreboval znova pridať
+       na plochu (napr. na inom telefóne), blok "meta refresh" aj blok so
+       "script" nižšie si predtým dočasne vymaž, ulož, pridaj na plochu, a
+       potom ich vráť naspäť. -->
+  <meta http-equiv="refresh" content="0; url=https://script.google.com/macros/s/AKfycby_R1FhSf-NP_ZiGT5-1hAnwp6pRGzJUp0NM6VcpRmXuaOllIK5TigWfSkktwF1NgoW/exec">
+  <script>
+    location.replace('https://script.google.com/macros/s/AKfycby_R1FhSf-NP_ZiGT5-1hAnwp6pRGzJUp0NM6VcpRmXuaOllIK5TigWfSkktwF1NgoW/exec');
+  </script>
 
   <style>
     html, body {
